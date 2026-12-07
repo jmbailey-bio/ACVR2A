@@ -1,0 +1,5 @@
+round,comparison,scale,gene,mean_hf_lp,mean_lf_hp,n_donors,n_concordant,expected
+1,HF-LP versus LF-HP,median_of_ratios_log2,KLF4,8.5642,7.16237,9,9,higher in HF-LP
+1,HF-LP versus LF-HP,median_of_ratios_log2,NOS3,13.7185,12.8542,9,9,higher in HF-LP
+1,HF-LP versus LF-HP,median_of_ratios_log2,KLF2,10.3655,9.88939,9,8,higher in HF-LP
+1,HF-LP versus LF-HP,median_of_ratios_log2,ANGPT2,10.8598,12.1418,9,9,lower in HF-LP

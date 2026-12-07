@@ -1,0 +1,10 @@
+{
+  "retrieved_date": "7 December 2026",
+  "retrieved_local": "2026-12-07T06:31:33-05:00",
+  "timezone": "America/New_York",
+  "url": "https://api.fda.gov/drug/event.json?search=patient.drug.openfda.generic_name:\"sotatercept\"&limit=1",
+  "http_status": 429,
+  "error_code": "OVER_RATE_LIMIT",
+  "retry_after": "44907",
+  "message": "You have exceeded your rate limit. Try again later or contact us for assistance: https://api.fda.gov:443"
+}

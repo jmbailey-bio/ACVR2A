@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "Cite the author, manuscript title, and DOI when referencing this preprint."
+title: "Activin receptor IIA in pulmonary arterial hypertension: flow versus static, ectodomain burial, and a dorsomorphin vector"
+type: software
+authors:
+  - family-names: "Bailey"
+    given-names: "Jacob M."
+    affiliation: "Independent Researcher"
+    email: "jacob.michael.bailey@gmail.com"
+    orcid: "https://orcid.org/0009-0000-6433-5772"
+version: "1.0.0"
+date-released: "2026-12-07"
+doi: "10.5281/zenodo.24932297"
+repository-code: "https://github.com/jmbailey-bio/ACVR2A"
+license: "MIT"
