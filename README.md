@@ -3,7 +3,7 @@
 Passed internal AI review (2026-12-07).
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24932297.svg)](https://doi.org/10.5281/zenodo.24932297)
-[![Verified Reproducible](https://github.com/jmbailey-bio/ACVR2A/actions/workflows/verify.yml/badge.svg)](https://github.com/jmbailey-bio/ACVR2A/actions/workflows/verify.yml)
+[![Source and artifact checks](https://github.com/jmbailey-bio/ACVR2A/actions/workflows/verify.yml/badge.svg)](https://github.com/jmbailey-bio/ACVR2A/actions/workflows/verify.yml)
 
 This preprint compares published PAH trial endpoints with three public-data analyses: donor-paired endothelial RNA-seq in GSE303084 (including a round-1 GEO metadata swap audit and flow-versus-static versus high-versus-low shear contrasts) plus lung FPKM in GSE272776, 960-point ectodomain burial in the 25 November 2026 ACVR2A miniprotein crystals and in activin and BMP complexes, and six achiral substitutions on dorsomorphin. The six ACVR2A-OPT compounds are computational substitutions on a promiscuous kinase scaffold, not tested inhibitors. The OpenFDA search for 2026 safety reports returned HTTP 429 (`OVER_RATE_LIMIT`, `Retry-After` 44,907 seconds) on 7 December 2026, archived in `openfda_rate_limit_status.json`; this archive does not contain FAERS counts.
 
