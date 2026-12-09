@@ -1,5 +1,7 @@
 # Activin receptor IIA in pulmonary arterial hypertension
 
+Passed internal AI review (2026-12-07).
+
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24932297.svg)](https://doi.org/10.5281/zenodo.24932297)
 [![Verified Reproducible](https://github.com/jmbailey-bio/ACVR2A/actions/workflows/verify.yml/badge.svg)](https://github.com/jmbailey-bio/ACVR2A/actions/workflows/verify.yml)
 
